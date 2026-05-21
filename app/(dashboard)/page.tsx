@@ -5,6 +5,9 @@ import { Terminal } from './terminal';
 export default function HomePage() {
   return (
     <main>
+      <div style={{ background: "linear-gradient(90deg,#6d28d9,#db2777)", color: "white", padding: "12px 20px", textAlign: "center", fontWeight: 600 }}>
+        ✨ New in this PR: a friendlier welcome banner — click around the live preview!
+      </div>
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="lg:grid lg:grid-cols-12 lg:gap-8">

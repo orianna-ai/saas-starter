@@ -1,0 +1,18 @@
+working_directory: .
+env:
+  AUTH_SECRET: "dummy-secret-for-preview"
+  BASE_URL: "http://127.0.0.1:3000"
+  POSTGRES_URL: "postgres://user:pass@localhost:5432/postgres"
+  STRIPE_SECRET_KEY: "sk_test_dummy"
+  STRIPE_WEBHOOK_SECRET: "whsec_dummy"
+install: pnpm install --no-frozen-lockfile
+start: pnpm exec next dev --hostname 127.0.0.1 --port 3000
+port: 3000
+healthcheck: /
+timeout_seconds: 240
+captures:
+  - name: Marketing homepage (PR change)
+    route: /
+    viewport:
+      width: 1440
+      height: 932
